@@ -18,9 +18,9 @@
 * [x] Tested in IE 11
 * [ ] Tested with [ChromeVox](https://www.chromevox.com/)
 * [ ] Tested with [VoiceOver](https://www.apple.com/accessibility/mac/vision/)(OSX) or [Narrator](https://support.microsoft.com/en-us/help/17173/windows-10-hear-text-read-aloud)(Windows)
-* [ ] The current creator & player properly handle older versions of the qset if there are any (use unit tests to confirm this)
-* [ ] `yarn test` runs tests and coverage
-* [ ] The tests all pass
-* [ ] If test coverage total increased, minimum values in `package.json` are updated to current coverage
+* [x] The current creator & player properly handle older versions of the qset if there are any (use unit tests to confirm this)
+* [x] `yarn test` runs tests and coverage
+* [x] The tests all pass
+* [x] If test coverage total increased, minimum values in `package.json` are updated to current coverage
 * [ ] `package.json` version matches the release tag (use `yarn version` for this)
 * [ ] Travis file exists and will runs tests, build, and deploys release files
