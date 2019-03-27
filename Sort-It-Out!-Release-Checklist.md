@@ -6,7 +6,7 @@
 * [x] `package.json` contains correct description, title, license etc.
 * [x] `yarn.lock` or `package-lock.json` is included an up to date in git
 * [x] `install.yaml` values are correct for the widget
-* [ ] `install.yaml`'s `supported_data` property matches the type of questions you want to import
+* [x] `install.yaml`'s `supported_data` property matches the type of questions you want to import
 * [x] The `demo.json` qset is a good example of typical use case
 * [x] The `demo.json` qset exemplifies as many of the widget's features as it can
 * [x] If using `AngularJS`(https://angularjs.org/), try to use the [same version used in Materia](https://github.com/ucfopen/Materia/blob/master/fuel/app/config/js.php#L11)
